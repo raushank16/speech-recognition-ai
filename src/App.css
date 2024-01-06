@@ -1,0 +1,16 @@
+.btn{
+    padding: 10px 15px;
+    font-size: 20px;
+    color: white;
+    margin: 0px 5px;
+}
+
+.btn1{
+    background-color: blue;
+}
+.btn2{
+    background-color: red;
+}
+.btn3{
+    background-color: green;
+}
