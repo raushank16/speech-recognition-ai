@@ -64,7 +64,7 @@ const App = () => {
       <p>3. open (website name) Ex: google.com, facebook.com</p>
       <p>5. clear</p>
       {/* <button onClick={SpeechRecognition.startListening}>Start</button> */}
-      <button onClick={SpeechRecognition.startListening({continuous:true, language:'en-IN'})}>Start</button>
+      <button onClick={SpeechRecognition.startListening({continuous:true, language:'en-US'})}>Start</button>
       <button onClick={SpeechRecognition.stopListening}>Stop</button>
       <button onClick={resetTranscript}>Reset</button>
       <p>{transcript}</p>
